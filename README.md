@@ -19,9 +19,6 @@ Home-Based Coding Enthusiast 🏡💻
   <br>
 
 ## 📈 GitHub Stats
-<a href="http://www.github.com/YIGeenula"><img src="https://github-readme-stats.vercel.app/api?username=YIGeenula&show_icons=true&hide=&count_private=true&title_color=3382ed&text_color=10b981&icon_color=ffffff&bg_color=181824&hide_border=true&show_icons=true" alt="YIGeenula's GitHub stats" /></a>
-
-<br>
 
 <a href="http://www.github.com/YIGeenula"><img src="https://github-readme-streak-stats.herokuapp.com/?user=YIGeenula&stroke=10b981&background=181824&ring=3382ed&fire=3382ed&currStreakNum=10b981&currStreakLabel=3382ed&sideNums=10b981&sideLabels=10b981&dates=10b981&hide_border=true" /></a>
 
