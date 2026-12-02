@@ -6,7 +6,7 @@
 
 Home-Based Coding Enthusiast 🏡💻 
 
-**[🌊 SURF MY PORTFOLIO](https://www.codexblaze.com)**
+**[🌊 SURF MY PORTFOLIO](https://codexblaze.vercel.app/)**
  
 
 ## 🌐 Socials
